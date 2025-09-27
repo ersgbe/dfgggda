@@ -1,0 +1,232 @@
+.accordeon .accordeon-item {
+	margin-bottom: 20px;
+}
+.accordeon .qustion {
+	position: relative;
+    display: flex;
+    min-height: 8rem;
+    padding: 2rem 1rem 2rem 3rem;
+    box-sizing: border-box;
+    cursor: pointer;
+    justify-content: space-between;
+}
+/*.accordeon .qustion:before {
+	font-family: "FontAwesome";
+	font-style: normal;
+	font-weight: normal;
+	speak: none;
+	content: "\f107";
+	font-size:22px;
+	position: absolute;
+	top: 13px;
+	right: 24px;
+	transition: 0.2s;
+}*/
+.accordeon .qustion.active img {
+	transform: rotate(-180deg);
+}
+.questimg {
+	position: absolute;
+    top: 2rem;
+    right: 2rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    background-color: #f5f3f6;
+    font-size: 2rem;
+    color: #637381;
+    transition: all .25s ease-in-out;
+}
+.accordeon .ans {
+	/*padding: 16px 20px;
+	border: 1px solid #c3c3c3;*/
+	margin: 0;
+	border-bottom-right-radius: 2px;
+	border-bottom-left-radius: 2px;
+	position: relative;
+	top: -1px;
+}
+.acc2 {
+	padding-left: 0px!important;
+	 font-weight: 400;
+	   padding-right: 0!important;
+}
+.acans2 {
+    padding-right: 10rem;
+    font-size: 2rem;
+    line-height: 140%;
+    color: #637381;
+}
+.accordeon .qustion.active {
+	border: none;
+}
+.questimg2 {
+	right: 0;
+}
+.qustion2:hover {
+	opacity: 0.5;
+}
+.dntab {
+	display: none;
+}
+.dntab1 {
+
+}
+
+
+
+.whatsapp {
+    background: #30d64f;
+}
+
+.viber {
+    background: #7b519d;
+}
+
+.call {
+    background: #ff2241;
+}
+
+.phone {
+    background: #03a9f4;
+}
+
+.yellow {
+    background: rgba(244,67,54,0.8);
+}
+
+.multibutton {
+    position: fixed;
+    right: 30px;
+    bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 70px;
+    height: 70px;
+    transition: 0.2s ease;
+}
+
+.multibutton:hover {
+    width: auto;
+    height: auto;
+}
+
+.multibutton:hover .multibutton__list {
+    position: relative;
+    top: auto;
+    bottom: 10px;
+    visibility: visible;
+}
+
+.multibutton:hover .multibutton__item {
+    visibility: visible;
+    opacity: 1;
+    transition: 0.3s ease;
+    transform: scaleX(1) scaleY(1) translateY(0);
+}
+
+.multibutton__list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    position: absolute;
+    right: 13px;
+    top: 80px;
+    visibility: hidden;
+    transition: 0.3s ease;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.multibutton__title {
+    font-size: 12px;
+    color: #fff;
+    text-decoration: none;
+    background: rgba(0,0,0,0.8);
+    padding: 10px;
+    border-radius: 30px;
+}
+
+.multibutton__item {
+    display: flex;
+    align-items: center;
+    margin: 4px 0;
+    transform: scaleX(0.4) scaleY(0.4) translateY(150px);
+    opacity: 0;
+    visibility: hidden;
+}
+
+.multibutton__button {
+    width: 70px;
+    height: 70px;
+    background: rgba(244,67,54,0.8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    animation: animation_button 3s linear infinite;
+    transition: all 200ms ease-out;
+}
+
+@keyframes animation_button {
+    0% {
+        box-shadow: 0 0 0 0 #ffba26, 0 0 0 0 rgba(244,67,54,0.8);
+    }
+    40% {
+        box-shadow: 0 0 0 13.62667px rgba(244,67,54,0.8), 0 0 0 6.81333px rgba(244,67,54,0.8);
+    }
+    
+}
+
+.multibutton__button svg {
+    width: 30px;
+    height: 30px;
+    fill: #fff;
+}
+
+.multibutton__item:nth-child(1) .multibutton__icon{
+    background: #03a9f4;
+}
+
+.multibutton__item:nth-child(2) .multibutton__icon{
+    background: #ff2241;
+}
+
+.multibutton__item:nth-child(3) .multibutton__icon{
+    background: #7b519d;
+}
+
+.multibutton__item:nth-child(4) .multibutton__icon{
+    background: #30d64f;
+}
+
+.multibutton__icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+}
+
+.multibutton__icon svg{
+    width: 26px;
+    height: 26px;
+    fill: #fff;
+}
+
+
+
+
+@media only screen and (max-width : 1025px) {
+	.ZQfMnc {
+		display: none;
+	}
+}
